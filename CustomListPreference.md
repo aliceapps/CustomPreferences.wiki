@@ -4,7 +4,7 @@ CustomListPreference works the same way as ListPreference, but shows custom dial
 
 How to use it in preferences.xml file:<br/>
 `    <com.aliceapps.custompreferences.listPreference.CustomListPreference
-        xmlns:aliceapps="http://schemas.android.com/apk/res/com.aliceapps.custompreferences"
+xmlns:aliceapps="http://schemas.android.com/apk/res/com.aliceapps.custompreferences"
         android:layout_width="match_parent"
         android:dialogTitle="Test other"
         android:negativeButtonText="Negative"
