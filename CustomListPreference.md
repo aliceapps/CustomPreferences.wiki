@@ -1,6 +1,6 @@
 CustomListPreference works the same way as ListPreference, but shows custom dialog with custom layout.
 
-## How to use it in preferences.xml file:<br/>
+## How to use it in preferences.xml file<br/>
 
 `<com.aliceapps.custompreferences.listPreference.CustomListPreference`<br/>
 `android:dialogTitle="Some Dialog Title"`<br/>
@@ -23,7 +23,7 @@ CustomListPreference works the same way as ListPreference, but shows custom dial
 **android:layout** - layout used for preference on preference screen<br/>
 **android:dialogLayout** - layout used in preference dialog
 
-## Layout requirements:
+## Layout requirements
 ### Preference layout:
 Preference layout has the same structure as ListPreference layout, must contain:
  * TextView @android:id/title - will be used to show title
