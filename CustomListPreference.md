@@ -3,7 +3,8 @@
 CustomListPreference works the same way as ListPreference, but shows custom dialog with custom layout.
 
 How to use it in preferences.xml file:<br/>
-` <com.aliceapps.custompreferences.listPreference.CustomListPreference<br/>
+` <com.aliceapps.custompreferences.listPreference.CustomListPreference
+
  xmlns:aliceapps="http://schemas.android.com/apk/res/com.aliceapps.custompreferences"<br/>
  android:title="Preference title" - Title visible on the preference screen<br/>
  android:dialogTitle="Dialog title" - Title visible in the dialog<br/>
