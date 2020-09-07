@@ -5,5 +5,5 @@ Currently existing classes:
 * CustomListPreference
 * CustomTimePreference
 
-**CustomListPreference** extends ListPreference and offers the same functionality with custom Dialog layout.<br/>
+**[CustomListPreference](https://github.com/aliceapps/CustomPreferences/wiki/CustomListPreference)** extends ListPreference and offers the same functionality with custom Dialog layout.<br/>
 **CustomTimePreference** stores time values in "minutes from midnight" format and uses TimePicker dialog for time selection.
